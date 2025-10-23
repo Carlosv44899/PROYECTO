@@ -1,1 +1,5 @@
 15558;zanahorias moradas;5.0;10
+20;Aceite;25.0;6
+5338;Manzana;10.0;10
+001;Manzanas;3.0;100
+003;Pan;3.0;10

@@ -1,2 +1,12 @@
-1558;Carlos;Guatemala;54995995
-2552;pity;juen;87899765
+1558;Carlos;Guatemala;null
+2552;pity;juen;null
+23;Aceite;null;null
+C001;Carlos Vásquez;Guatemala;null
+C001;Carlos Vásquez;Guatemala;null
+C8;fin;fin;null
+C9;Dalila;casa;null
+001;Carlos;Guatemala;null
+Dalila;null;null;null
+002;Emanuel;guatemala;null
+001;Carlos;Guatemala;null
+002;Emanuel;guatemala;null
